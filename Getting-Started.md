@@ -1,0 +1,7 @@
+DISCVR is an extension to LabKey Server. To install and use DISCVR, follow these instructions:
+
+1) You must first download and install LabKey Server. [Click here for instructions and the latest LabKey Server version](https://www.labkey.org/wiki/home/LabKey%20Server%20Documentation/page.view?name=installServerDemo).  
+
+2) Once you have installed LabKey, you need to download the DISCVR modules. You must download the version of DISCVR that matches your LabKey Server's version. For example, if your LabKey Server is version 15.1, you must use the 15.1 version of DISCVR. The server version is shown on the LabKey download page, or when running the installer. The modules can be obtained from the Source tab on this site, or by clicking here. For the general lab modules only, download LDK.module and laboratory.module. If you are interested in the SequenceAnalysis tools, also download this module.
+
+3) Download the modules and place them in the /modules folder of your LabKey Server installation. On a windows machine it is typically installed in c:\Program Files\LabKey Server. The \modules folder should already contain a series of other files ending in '.module'. Place the DISCVR .module files in this folder and restart your LabKey Server.
