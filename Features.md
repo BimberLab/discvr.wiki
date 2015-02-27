@@ -6,6 +6,10 @@ There are two sides to the system.  The first will let you manage any files and 
 
 ![](https://raw.githubusercontent.com/bbimber/discvr/master/docs/Workbook.png)
 
+Within each workbook, you can type basic detail about you work, and upload any type of file (note: you can drag/drop files into the file area):
+
+![](https://raw.githubusercontent.com/bbimber/discvr/master/docs/Workbook3.png)
+
 This gives your group an easily searchable list of all your experiments/projects.  You can either use the search box to search within any file you have uploaded, or click the column headers to filter specifically within the title or description:
 
 ![](https://raw.githubusercontent.com/bbimber/discvr/master/docs/Workbook2.png)
