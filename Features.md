@@ -6,6 +6,6 @@ There are two sides to the system.  The first will let you manage any files and 
 
 ![](https://raw.githubusercontent.com/bbimber/discvr/master/docs/Workbook.png)
 
-This gives your group an easily searchable list of all your experiments/projects:
+This gives your group an easily searchable list of all your experiments/projects.  You can either use the search box to search within any file you have uploaded, or click the column headers to filter specifically within the title or description:
 
 ![](https://raw.githubusercontent.com/bbimber/discvr/master/docs/Workbook2.png)
