@@ -2,7 +2,7 @@
 
 DISCVR is a web-based system designed to help individual labs manage and utilize the data they create. It is a series of modules that extend [LabKey Server](https://labkey.org/), a robust open-source platform designed to manage scientific data with a large and active user base. The objective of DISCVR is to provide additional features tailored specifically to research labs, beyond what is available through a standard LabKey Server.  
 
-This project is closely linked to [DISCVR-Seq](https://github.com/bbimber/discvr-seq), which is a sub-project aimed at next-generation sequencing.
+This project is closely linked to [DISCVR-Seq](https://github.com/bbimber/discvr-seq/wiki), which is a sub-project aimed at next-generation sequencing.
 
 ### What Does DISCVR Do?
 DISCVR makes it easy for individual labs to create and adapt a website to manage their data. It allows labs to leverage the power of a database to store and find information. It builds on many years of experience trying to produce a system that works within the culture and constraints of an academic lab. DISCVR is designed to produce benefit for the lab while recognizing that no lab has the time or resources to spend hours cataloging information.
