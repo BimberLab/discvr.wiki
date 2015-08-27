@@ -24,7 +24,7 @@ Second, effectively managing data can add capabilities. There may be interesting
 I was lucky enough to complete my Ph.D. in a lab where data management was built into the culture (these modules draw heavily from ideas taken from from the O'Connor lab). I quickly saw that this was going to save a lot of time, and was genuinely different than other labs where I had worked. As a member of a lab, effectively using systems like DISCVR can help you be more efficient. If you have multiple people working on a project, or if you manage other lab members, even the most basic centralized organization of data can help.
 
 ### How Do I Get Started?
-Please read these instructions to begin
+[Please read these instructions to begin](https://github.com/bbimber/discvr/wiki/Getting-Started)
 
 ### How Does DISCVR Relate to LabKey Server?
 LabKey Server is an open-source platform designed to manage scientific data. It is used by a large and diverse set of research groups, both large and small. The core of LabKey is built by professional software developers, and has enterprise level security and data-sharing capabilities. DISCVR consists of modules that extend LabKey. Our goal is to leverage the features of LabKey Server, and to professionally augment them where appropriate. New versions of DISCVR are released in conjunction with LabKey Server releases.  DISCVR is open-source, and has regular automated software testing.
